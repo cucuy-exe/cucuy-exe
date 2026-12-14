@@ -12,8 +12,11 @@ horror, psychological creepypasta narratives, and retro hardware aesthetics.
 Design
 ---
 ### Featured Projects
-#### 1. '[Psychosis]' *(In Development)*
-* **Engine / Tech:** Godot 4 / Unity / C++
+#### 1. '[The Perfect Host]' *(In Development)*
+* **Engine / Tech:** Godot 4 / C++
+
+#### 2. '[Camp Ahmocualli]' *(In Development)*
+* **Engine / Tech:** Godot 4 / C++
   
 * **Playable Demo:** (Coming Soon) [Play on itch.io](https://cucuy-exe.itch.io) | **Source:** [View Repository]
 (#)
